@@ -13,7 +13,7 @@ public class CharacterMemLocalDataSource {
         return storage;
     }
 
-    public void save(CharacterModel character) {
+    public void add(CharacterModel character) {
         storage.add(character);
     }
 
